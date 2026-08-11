@@ -19,7 +19,12 @@ form.addEventListener("submit", async (event) => {
  const message = document.getElementById("message");
  if (data.success) {
  message.innerText = "ยินดีต้อนรับ " + data.name;
+ sessionStorage.setItem("loggedIn", "true");
+ sessionStorage.setItem("name", data.name);
+    window.location.href = "dashboard.html";
+
  } else {
  message.innerText = data.message;
+
  }
 });

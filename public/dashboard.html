@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+ <meta charset="UTF-8">
+ <title>Student CRUD</title>
+</head>
+<body>
+ <h1>Student Management</h1>
+ <p id="welcome"></p>
+ <button onclick="logout()">Logout</button>
+ <hr>
+ <h2>เพิ่ม /แกไ้ขนกัศึกษา</h2>
+ <input type="hidden" id="mongoId">
+ <label>Student ID</label>
+ <input type="text" id="studentId">
+ <label>Name</label>
+ <input type="text" id="name">
+ <label>Major</label>
+ <input type="text" id="major">
+ <button onclick="saveStudent()">Save</button>
+ <button onclick="clearForm()">Clear</button>
+ <hr>
+ <h2>ข้อมูลนักศึกษา</h2>
+ <table border="1">
+ <thead>
+ <tr>
+ <th>Student ID</th>
+ <th>Name</th>
+ <th>Major</th>
+ <th>Action</th>
+ </tr>
+ </thead>
+ <tbody id="studentTable"></tbody>
+ </table>
+ <script src="dashboard.js"></script>
+</body>
+</html>
